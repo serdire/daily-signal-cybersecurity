@@ -1,22 +1,22 @@
 {
-  "slug": "ransomware-backups",
-  "category": "Resilience",
-  "image": "images/backups.svg",
-  "imageAlt": "Protected data storage with a secure backup shield",
-  "title": "A backup is only good if you can restore it",
-  "summary": "A backup that is always connected may be reachable during a ransomware incident. Separate copies and occasional restore tests can make the difference between having a backup and being able to recover.",
-  "readingTime": 5,
+  "slug": "multi-factor-authentication",
+  "category": "Identity",
+  "image": "images/mfa.svg",
+  "imageAlt": "A phone showing a secure second-factor sign-in",
+  "title": "Multi-factor authentication adds another checkpoint",
+  "summary": "Multi-factor authentication asks for more than a password. It can reduce the risk that a stolen password alone is enough to access an account.",
+  "readingTime": 4,
   "body": [
-    "Backups are copies of important data that let you recover after a device failure, accidental deletion or cyber incident. But a backup attached to the same computer, or controlled by the same compromised account, may be exposed to the same problem as the original files.",
-    "Keep a separate copy that is offline or protected from routine account access. For a business, that might mean using access controls and a recovery plan that prevent an attacker who compromises a workstation from also deleting backup copies. The right design depends on the environment and the value of the data.",
-    "Test recovery before an emergency. Restore a small selection of files, check they open correctly, and make sure someone knows how to perform the process. A successful backup report does not prove that the data can be recovered when you need it."
+    "A password is one kind of proof that you are the account holder. Multi-factor authentication adds another kind, such as a code, security key or device approval. This extra step can block some attacks that rely only on stolen passwords.",
+    "The methods are not all equally resistant to phishing. Where available, a passkey or hardware security key can provide stronger protection than a code entered into a website. An authenticator app can be a useful alternative. Text-message codes may be better than no additional factor, but can have weaknesses.",
+    "Treat unexpected sign-in approvals as warning signs. Do not approve a prompt you did not initiate or share a one-time code with someone who contacts you. Save recovery codes securely and review how to revoke devices you no longer use."
   ],
   "takeaways": [
-    "Keep at least one backup copy isolated from everyday device and account access.",
-    "Test restoring files instead of relying only on successful backup notifications.",
-    "Know who can restore systems and where recovery instructions are kept."
+    "Turn on MFA for email, financial and other important accounts.",
+    "Prefer phishing-resistant sign-in options where available.",
+    "Never approve an unexpected prompt or share a one-time code."
   ],
-  "sourceName": "CISA: StopRansomware Guide",
-  "sourceUrl": "https://www.cisa.gov/stopransomware/ransomware-guide",
-  "featuredOn": "2026-12-22"
+  "sourceName": "CISA: More than a Password",
+  "sourceUrl": "https://www.cisa.gov/mfa",
+  "featuredOn": "2026-12-26"
 }
