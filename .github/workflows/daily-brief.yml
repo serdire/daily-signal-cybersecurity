@@ -9,16 +9,7 @@ on:
       - 'current.json'
       - 'current-wordmark.json'
   schedule:
-    - cron: "7 1 * * *"
-    - cron: "31 3 * * *"
-    - cron: "55 5 * * *"
-    - cron: "19 8 * * *"
-    - cron: "43 10 * * *"
-    - cron: "7 13 * * *"
-    - cron: "31 15 * * *"
-    - cron: "55 17 * * *"
-    - cron: "19 20 * * *"
-    - cron: "43 22 * * *"
+    - cron: "23 0,12 * * *"
 
 permissions:
   contents: write
